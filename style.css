@@ -266,6 +266,10 @@ section {
     gap: 4rem;
 }
 
+.feature-row.reverse {
+    flex-direction: row-reverse;
+}
+
 .feature-text {
     flex: 1;
 }
@@ -373,5 +377,5 @@ footer p {
 @media (max-width: 768px) {
     .hero h1 { font-size: 3rem; }
     .nav-links { display: none; }
-    .feature-row { flex-direction: column; }
+    .feature-row, .feature-row.reverse { flex-direction: column; }
 }
